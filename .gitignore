@@ -1,0 +1,14 @@
+# Виртуальное окружение (очень тяжелая папка, не нужна на GitHub)
+.venv/
+venv/
+.idea/
+
+# Секретные ключи (ЗАПРЕЩЕНО ВЫКЛАДЫВАТЬ)
+creds.json
+
+# Временные файлы и фото
+temp_card.jpg
+debug.html
+debug_ocr.jpg
+__pycache__/
+*.log
